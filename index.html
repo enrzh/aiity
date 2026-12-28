@@ -6,37 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'">
   <title>aiity (Chat) | Discontinued for now</title>
-  <meta name="description" content="Discontinued for now. aiity was an iOS chat app where several AI agents could work together in one conversation.">
+  <meta name="description" content="Discontinued for now. On iPhone, AI agents could debate a question and build small tools in the conversation.">
   <link rel="canonical" href="https://enrzh.github.io/aiity/">
   <link rel="alternate" hreflang="en" href="https://enrzh.github.io/aiity/">
   <link rel="alternate" hreflang="de" href="https://enrzh.github.io/aiity/de/">
   <link rel="alternate" hreflang="x-default" href="https://enrzh.github.io/aiity/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="aiity (Chat) | Discontinued for now">
-  <meta property="og:description" content="Discontinued for now. aiity was an iOS chat app where several AI agents could work together in one conversation.">
+  <meta property="og:description" content="Discontinued for now. On iPhone, AI agents could debate a question and build small tools in the conversation.">
   <meta property="og:url" content="https://enrzh.github.io/aiity/">
-  <meta property="og:image" content="https://enrzh.github.io/aiity/06-composer.jpg">
+  <meta property="og:image" content="https://enrzh.github.io/aiity/chat-01-conversation.jpg">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="site.css">
 </head>
-<body>
-<header class="shell header">
-  <a href="https://aiity.de">aiity.de</a>
+<body class="aiity">
+<header><div class="shell header">
+  <a class="brand" href="./"><img src="icon.png" width="36" height="36" alt="">aiity (Chat)</a>
+  <nav><a href="#features">Features</a> <a href="#build">Build</a></nav>
   <a href="de/" lang="de" hreflang="de">Deutsch</a>
-</header>
-<main id="main">
+  <a class="button primary" href="https://github.com/enrzh/aiity">Source</a>
+</div></header>
+<main id="main" class="shell">
   <aside class="shell archive"><strong>Discontinued for now</strong>
-    Development has stopped. There are no updates. The app is unavailable on the App Store.
-    The source code remains available.
-  </aside>
-  
-  <h1><img src="icon.png" width="72" height="72" alt="">aiity (Chat)</h1>
-  <p class="lede">aiity was an iOS chat app where several AI agents could work together in one conversation.</p>
-  <p>You could ask for an interval timer or a recipe converter. An agent built the tool in the chat. You could try it there and save it for offline use.</p>
-  <p class="links"><a href="https://github.com/enrzh/aiity">View source</a>MIT license</p><div class="shots"><figure><a href="06-composer.jpg"><img src="06-composer.jpg" alt="Ask for a tool"></a><figcaption>Ask for a tool</figcaption></figure>
-<figure><a href="05-conversation.jpg"><img src="05-conversation.jpg" alt="Inside a chat"></a><figcaption>Inside a chat</figcaption></figure>
-<figure><a href="02-agents.jpg"><img src="02-agents.jpg" alt="AI agents"></a><figcaption>AI agents</figcaption></figure></div>
+    No updates. Unavailable on the App Store.</aside><div class="intro"><h1>One chat, several voices</h1><p>On iPhone, AI agents could debate a question and build small tools in the conversation.</p>
+    <div class="actions"><a class="button primary" href="#features">Group chat</a>
+    <a class="button" href="#build">Build it yourself</a></div>
+    <div class="phones"><a href="chat-01-conversation.jpg"><img src="chat-01-conversation.jpg" width="506" height="1100" alt="A request for an interval timer in chat"></a><a href="chat-02-miniapp.jpg"><img src="chat-02-miniapp.jpg" width="506" height="1100" alt="Interval timer ready to start at 40 seconds"></a><a href="chat-03-agents.jpg"><img src="chat-03-agents.jpg" width="506" height="1100" alt="Agent list with a researcher, critic and lead"></a></div></div><section class="split feature" id="features"><div><h2>A second opinion</h2><p>Each agent had a name, a role and a model. In a group chat, agents could see who made each suggestion and disagree with one another.</p><p>One agent spoke last. Its job was to make a decision and name the next step.</p></div><figure><img src="chat-03-agents.jpg" width="506" height="1100" alt="Agent list with a researcher, critic and lead" loading="lazy"></figure></section><section class="split feature"><div><h2>A timer made in chat</h2><p>The request was for eight rounds of 40 seconds of exercise and 20 seconds of rest. An agent built a timer you could try in the conversation and save for offline use.</p><p>Each mini app ran in a sandboxed web view with separate storage. It had no access to chats or keys and needed permission to use the network.</p></div><figure><img src="chat-02-miniapp.jpg" width="506" height="1100" alt="Interval timer ready to start at 40 seconds" loading="lazy"></figure></section><section class="split feature"><div><h2>Your own connection</h2><p>The iPhone sent requests directly to the provider you chose. Your API key stayed in the keychain. There was no aiity server.</p><p>You could also run a model on a computer on your network or on the iPhone itself, even without a connection.</p></div><figure><img src="chat-05-settings.jpg" width="506" height="1100" alt="Provider, iCloud sync and backup settings" loading="lazy"></figure></section><section><h2>Ten languages</h2><p>The interface was available in German, English, Spanish, French, Portuguese, Italian, Simplified Chinese, Japanese, Russian and Arabic.</p></section><section id="build"><h2>Build for iPhone</h2><p>For iOS 17 or later, use Xcode 26 with the iOS platform and Metal Toolchain installed. Run XcodeGen in the repository to create the project from project.yml.</p><pre><code>xcodegen generate
+open AIApp.xcodeproj</code></pre>
+    <div class="actions"><a class="button primary" href="https://github.com/enrzh/aiity">Source code</a>MIT license</div></section>
+
 </main>
+<nav class="shell more"><strong>More from aiity</strong>
+    <a href="https://enrzh.github.io/Day/en/">Day</a> <a href="https://enrzh.github.io/sAiity/">Syllivra</a> <a href="https://enrzh.github.io/pass-y/en/">Pass-Y</a> <a href="https://enrzh.github.io/cookie-sync/">Cookie Sync</a> <a href="https://enrzh.github.io/leanium/">Leanium</a> <a href="https://enrzh.github.io/mAiity/">mAiity</a> <a href="https://enrzh.github.io/hAiity/">hAiity</a></nav>
 <footer class="shell footer">
   <a href="https://aiity.de">aiity.de</a>
   <a href="https://aiity.de/impressum">Legal notice</a>

@@ -6,37 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'">
   <title>aiity (Chat) | Vorerst eingestellt</title>
-  <meta name="description" content="Vorerst eingestellt. aiity war eine Chat-App für iOS. Mehrere KI-Agenten konnten im selben Gespräch zusammenarbeiten.">
+  <meta name="description" content="Vorerst eingestellt. Auf dem iPhone konnten KI-Agenten miteinander diskutieren und direkt im Gespräch kleine Werkzeuge bauen.">
   <link rel="canonical" href="https://enrzh.github.io/aiity/de/">
   <link rel="alternate" hreflang="en" href="https://enrzh.github.io/aiity/">
   <link rel="alternate" hreflang="de" href="https://enrzh.github.io/aiity/de/">
   <link rel="alternate" hreflang="x-default" href="https://enrzh.github.io/aiity/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="aiity (Chat) | Vorerst eingestellt">
-  <meta property="og:description" content="Vorerst eingestellt. aiity war eine Chat-App für iOS. Mehrere KI-Agenten konnten im selben Gespräch zusammenarbeiten.">
+  <meta property="og:description" content="Vorerst eingestellt. Auf dem iPhone konnten KI-Agenten miteinander diskutieren und direkt im Gespräch kleine Werkzeuge bauen.">
   <meta property="og:url" content="https://enrzh.github.io/aiity/de/">
-  <meta property="og:image" content="https://enrzh.github.io/aiity/06-composer.jpg">
+  <meta property="og:image" content="https://enrzh.github.io/aiity/chat-01-conversation.jpg">
   <link rel="icon" href="../icon.png">
   <link rel="stylesheet" href="../site.css">
 </head>
-<body>
-<header class="shell header">
-  <a href="https://aiity.de">aiity.de</a>
+<body class="aiity">
+<header><div class="shell header">
+  <a class="brand" href="./"><img src="../icon.png" width="36" height="36" alt="">aiity (Chat)</a>
+  <nav><a href="#features">Funktionen</a> <a href="#build">Bauen</a></nav>
   <a href="../" lang="en" hreflang="en">English</a>
-</header>
-<main id="main">
+  <a class="button primary" href="https://github.com/enrzh/aiity">Quelltext</a>
+</div></header>
+<main id="main" class="shell">
   <aside class="shell archive"><strong>Vorerst eingestellt</strong>
-    Die Entwicklung ruht. Es gibt keine Updates. Die App ist nicht im App Store verfügbar.
-    Der Quelltext bleibt einsehbar.
-  </aside>
-  
-  <h1><img src="../icon.png" width="72" height="72" alt="">aiity (Chat)</h1>
-  <p class="lede">aiity war eine Chat-App für iOS. Mehrere KI-Agenten konnten im selben Gespräch zusammenarbeiten.</p>
-  <p>Auf Wunsch baute ein Agent direkt im Chat einen Intervalltimer oder einen Umrechner für Rezepte. Das Werkzeug ließ sich sofort ausprobieren und für die Offline-Nutzung speichern.</p>
-  <p class="links"><a href="https://github.com/enrzh/aiity">Quelltext ansehen</a>MIT-Lizenz</p><div class="shots"><figure><a href="../06-composer.jpg"><img src="../06-composer.jpg" alt="Nach einem Werkzeug fragen"></a><figcaption>Nach einem Werkzeug fragen</figcaption></figure>
-<figure><a href="../05-conversation.jpg"><img src="../05-conversation.jpg" alt="Im Chat"></a><figcaption>Im Chat</figcaption></figure>
-<figure><a href="../02-agents.jpg"><img src="../02-agents.jpg" alt="KI-Agenten"></a><figcaption>KI-Agenten</figcaption></figure></div>
+    Keine Updates. Nicht im App Store erhältlich.</aside><div class="intro"><h1>Mehrere Stimmen, ein Chat</h1><p>Auf dem iPhone konnten KI-Agenten miteinander diskutieren und direkt im Gespräch kleine Werkzeuge bauen.</p>
+    <div class="actions"><a class="button primary" href="#features">Gruppenchat</a>
+    <a class="button" href="#build">Selbst bauen</a></div>
+    <div class="phones"><a href="../chat-01-conversation.jpg"><img src="../chat-01-conversation.jpg" width="506" height="1100" alt="Anfrage für einen Intervalltimer im Chat"></a><a href="../chat-02-miniapp.jpg"><img src="../chat-02-miniapp.jpg" width="506" height="1100" alt="Startbereiter Timer mit 40 Sekunden"></a><a href="../chat-03-agents.jpg"><img src="../chat-03-agents.jpg" width="506" height="1100" alt="Agentenliste mit Recherche, Kritik und Leitung"></a></div></div><section class="split feature" id="features"><div><h2>Eine zweite Meinung</h2><p>Jeder Agent bekam einen Namen, eine Aufgabe und ein Modell. Im Gruppenchat sahen die anderen, von wem ein Vorschlag kam, und konnten widersprechen.</p><p>Ein Agent hatte das letzte Wort. Er sollte eine Entscheidung treffen und den nächsten Schritt nennen.</p></div><figure><img src="../chat-03-agents.jpg" width="506" height="1100" alt="Agentenliste mit Recherche, Kritik und Leitung" loading="lazy"></figure></section><section class="split feature"><div><h2>Ein Timer aus dem Chat</h2><p>Acht Runden mit je 40 Sekunden Training und 20 Sekunden Pause. Aus dieser Bitte baute ein Agent einen Timer, der sich sofort ausprobieren und für später offline speichern ließ.</p><p>Jede Mini-App lief in einer eigenen abgeschotteten Webansicht mit getrenntem Speicher. Chats und Schlüssel blieben außer Reichweite. Netzwerkzugriff brauchte eine Freigabe.</p></div><figure><img src="../chat-02-miniapp.jpg" width="506" height="1100" alt="Startbereiter Timer mit 40 Sekunden" loading="lazy"></figure></section><section class="split feature"><div><h2>Der eigene Zugang</h2><p>Das iPhone schickte Anfragen direkt an den gewählten Anbieter. Der eigene API-Schlüssel lag im Schlüsselbund. Einen aiity-Server gab es nicht.</p><p>Alternativ lief das Modell auf einem Rechner im eigenen Netzwerk oder ganz ohne Verbindung auf dem iPhone.</p></div><figure><img src="../chat-05-settings.jpg" width="506" height="1100" alt="Anbieter, iCloud-Synchronisierung und Datensicherung" loading="lazy"></figure></section><section><h2>Zehn Sprachen</h2><p>Die Oberfläche gab es auf Deutsch, Englisch, Spanisch, Französisch, Portugiesisch, Italienisch, vereinfachtem Chinesisch, Japanisch, Russisch und Arabisch.</p></section><section id="build"><h2>Für das iPhone bauen</h2><p>Für iOS 17 oder neuer braucht man Xcode 26 mit der iOS-Plattform und der Metal Toolchain sowie XcodeGen. Im Projektordner erzeugt XcodeGen das Projekt aus project.yml.</p><pre><code>xcodegen generate
+open AIApp.xcodeproj</code></pre>
+    <div class="actions"><a class="button primary" href="https://github.com/enrzh/aiity">Quelltext</a>MIT-Lizenz</div></section>
+
 </main>
+<nav class="shell more"><strong>Mehr von aiity</strong>
+    <a href="https://enrzh.github.io/Day/">Day</a> <a href="https://enrzh.github.io/sAiity/">Syllivra</a> <a href="https://enrzh.github.io/pass-y/">Pass-Y</a> <a href="https://enrzh.github.io/cookie-sync/">Cookie Sync</a> <a href="https://enrzh.github.io/leanium/de/">Leanium</a> <a href="https://enrzh.github.io/mAiity/de/">mAiity</a> <a href="https://enrzh.github.io/hAiity/de/">hAiity</a></nav>
 <footer class="shell footer">
   <a href="https://aiity.de">aiity.de</a>
   <a href="https://aiity.de/impressum">Impressum</a>
