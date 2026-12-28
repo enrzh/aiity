@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--muted:#52565b;--rule:#d8dadd;--panel:#f4f5f6}
+@media(prefers-color-scheme:dark){
+  :root{--muted:#bec2c7;--rule:#46494e;--panel:#242629}
+}
+body{margin:auto;max-width:48rem;padding:1.2rem clamp(1rem,5vw,3rem);font:1.05rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+header,footer,.links,h1{display:flex;align-items:center;gap:.5rem 1.5rem;flex-wrap:wrap}
+header{justify-content:space-between;padding-bottom:1rem;border-bottom:1px solid var(--rule)}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+footer{padding:1.4rem 0;border-top:1px solid var(--rule);margin-top:2rem}
+header,footer,figcaption{font-size:.92rem;color:var(--muted)}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;letter-spacing:-.03em}
+h1 img{border-radius:22%}
+h2{font-size:1.3rem;margin:1.8rem 0 .4rem}
+.lede{font-size:1.25rem;line-height:1.5}
+aside,pre{background:var(--panel);padding:1rem;border-radius:.5rem;margin-top:1.5rem}
+pre{white-space:pre-wrap;font-size:.92rem}
+aside strong{display:block}
+.shots{display:flex;gap:1rem;overflow-x:auto;padding:.75rem .25rem;scroll-snap-type:x proximity}
+figure{margin:0;flex:1 0 11rem;scroll-snap-align:start}
+figure img{display:block;width:100%;border-radius:12% / 5.5%;outline:1px solid var(--rule)}
+figcaption{margin-top:.7rem;text-align:center}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid var(--rule);padding:.5rem .25rem}
+th:first-child{text-align:left}
+@media(max-width:30rem){table{font-size:.85rem}}
+@font-face{font-family:Geologica;font-weight:300 800;font-display:swap;src:url(geologica-latin.woff2) format("woff2")}
+body{font-family:Geologica,system-ui,sans-serif}
