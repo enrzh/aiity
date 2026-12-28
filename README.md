@@ -1,29 +1,31 @@
-# aiity (DISCONTINUED for now)
-
-**AI it yourself.** A native iOS chat app where you talk to AI agents — one, or
-several at once — and the small tools you need get *built* in the conversation
-instead of installed.
-
-Ask for a timer that does your intervals, a converter for a recipe, a tracker
-for something only you care about. It appears as a self-contained web app inside
-a sandbox, usable immediately. Keep it and it lives with your apps and works
-offline; don't, and it's gone.
-
-There is no aiity server. You bring your own access — a cloud API key you
-already have, your own machine on the network, or a model running on the iPhone
-itself.
-
 <p align="center">
-  <img src="docs/screenshots/01-chats.png" width="24%" alt="Conversation list">
-  <img src="docs/screenshots/02-agents.png" width="24%" alt="Agents">
-  <img src="docs/screenshots/05-conversation.png" width="24%" alt="A conversation">
-  <img src="docs/screenshots/04-more.png" width="24%" alt="Settings">
+  <img src="https://enrzh.github.io/aiity/icon.png" width="96" alt="aiity (Chat) icon">
 </p>
 
-> **Status: on ice.** Discontinued for now — not on the App Store, and not
-> being worked on. The code stays here if you want to build it yourself.
-> 276 unit tests, and the notes in [`docs/`](docs/) try to be honest about
-> what is verified and what isn't — including the parts that aren't.
+# aiity (Chat)
+
+aiity is an iPhone chat app where AI agents can discuss a question and build small tools in the conversation.
+
+[Website](https://enrzh.github.io/aiity/) · [Website in German](https://enrzh.github.io/aiity/de/) · [aiity.de](https://aiity.de/)
+
+<p align="center">
+  <img src="https://enrzh.github.io/aiity/chat-01-conversation.jpg" width="24%" alt="Chat request for an interval timer">
+  <img src="https://enrzh.github.io/aiity/chat-02-miniapp.jpg" width="24%" alt="Interval timer ready to start at 40 seconds">
+  <img src="https://enrzh.github.io/aiity/chat-03-agents.jpg" width="24%" alt="Agent list with a researcher, a critic and a lead">
+  <img src="https://enrzh.github.io/aiity/chat-05-settings.jpg" width="24%" alt="Settings for model providers, iCloud sync and backups">
+</p>
+
+> **Development is paused.** The app is unavailable on the App Store.
+> You can [build it yourself](#build) from this repository.
+
+Ask for an interval timer or a recipe converter. The tool runs in a sandbox
+inside the chat. Save it to use it offline.
+
+There is no aiity server. Use your own API key, a model on your network
+or a model running on your iPhone.
+
+The project includes 276 unit tests. The notes in [`docs/`](docs/) describe
+what has been verified and what remains untested.
 
 Ten languages: German (the source), English, Spanish, French, Portuguese,
 Italian, Simplified Chinese, Japanese, Russian and Arabic.
